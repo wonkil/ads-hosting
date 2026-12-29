@@ -1,0 +1,140 @@
+@font-face {
+  font-family: "Story Myeongjo";
+  src: url("display.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --ink: #110e16;
+  --ivory: #fffaf4;
+  --lilac: #dcc5ff;
+  --serif: "Story Myeongjo", "AppleMyungjo", Batang, "Noto Serif CJK KR", serif;
+  font: 16px/1.6 "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", Arial, sans-serif;
+  background: var(--ink);
+  color: var(--ivory);
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+*, *::before, *::after { box-sizing: border-box }
+body, h1, h2, p, blockquote { margin: 0 }
+button, a { color: inherit; font: inherit; cursor: pointer; touch-action: manipulation }
+button { border: 0; padding: 0; background: none }
+a { text-decoration: none }
+:focus-visible { outline: 3px solid var(--lilac); outline-offset: 4px }
+[hidden], dialog:not([open]) { display: none !important }
+img { display: block; max-width: 100%; height: auto }
+svg { display: block; width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0 }
+.wrap { margin-inline: auto; width: min(85%, 1550px) }
+.stage { min-height: 100vh; min-height: 100svh; position: relative; isolation: isolate; display: flex; flex-direction: column }
+.scenery, .scenery::after { position: absolute; inset: 0; pointer-events: none }
+.scenery { z-index: -1 }
+.scenery img { width: 100%; height: 100%; object-fit: cover; object-position: 66% 32% }
+.scenery::after {
+  content: "";
+  background: linear-gradient(90deg, #100c16ed, #160f1ba6 30%, #190f1e30 54%, transparent 72%),
+    linear-gradient(180deg, #130e186b, transparent 22%, transparent 58%, #110d1696 83%, #100d16fa);
+}
+header, .language, .product, .actions, .button, footer, .notice, .soon { display: flex; align-items: center }
+header, footer { justify-content: space-between; gap: 22px }
+header { padding-top: max(20px, env(safe-area-inset-top)); min-height: clamp(92px, 12svh, 138px) }
+.logo img { width: clamp(152px, 12.8vw, 210px); filter: brightness(0) invert(1) }
+.language { gap: 1px; margin-right: -9px; text-shadow: 0 1px 12px #110f1c }
+.language svg { width: 19px; height: 19px; margin-right: 3px }
+.language button { min-width: 44px; min-height: 44px; font: 650 .92rem/1 Arial, sans-serif; opacity: .74; text-shadow: inherit }
+.language button[aria-pressed="true"], .language button:hover { opacity: 1 }
+.language span { width: 1px; height: 13px; background: #ffffff75 }
+main { flex: 1; display: flex; align-items: center; padding-block: clamp(58px, 8svh, 160px) }
+.product { gap: 10px; color: var(--lilac); font: 750 clamp(1.35rem, 1.67vw, 1.92rem)/1.2 Arial, sans-serif; letter-spacing: -.045em }
+.product img { width: 1.22em }
+h1 { font: 700 clamp(3.5rem, 5.24vw, 6.4rem)/1.28 var(--serif); letter-spacing: -.074em; margin: .34em 0 .31em -.045em; text-shadow: 0 4px 24px #160e1c63 }
+h1 em { color: var(--lilac); font-style: normal }
+.intro { font-size: clamp(1.1rem, 1.38vw, 1.65rem); line-height: 1.72; letter-spacing: -.035em; color: #f4eef6; text-shadow: 0 1px 10px #0e0a13ab }
+.intro span { display: block }
+.actions { gap: 12px; margin-top: clamp(28px, 4.3svh, 50px) }
+.button { gap: 10px; justify-content: center; min-height: 56px; border-radius: 100px; font-size: 1.025rem; font-weight: 700; letter-spacing: -.028em; padding: 0 25px; transition: background .2s, transform .2s }
+.install { background: #d7bfff; color: #20142e }
+.install svg, .soon svg { fill: currentColor; stroke: none }
+.install svg { width: 23px; height: 23px }
+.sample { border: 1px solid #f6edff65; background: #160f2380; backdrop-filter: blur(8px) }
+footer { padding: 30px 0 max(34px, env(safe-area-inset-bottom)); border-top: 1px solid #fff3; color: #d8d0dd; font-size: .94rem; letter-spacing: -.026em }
+.notice { gap: 19px }
+.soon { gap: 8px; font: 700 .8rem/1.5 Arial, sans-serif; text-transform: uppercase; letter-spacing: .11em; white-space: nowrap; color: var(--lilac) }
+.soon svg { width: 18px; height: 18px }
+small { white-space: nowrap; color: #c0b8c8; font: .89rem/1.6 Arial, sans-serif; letter-spacing: 0 }
+html:lang(en) { word-break: normal }
+html:lang(en) h1 { font-family: Georgia, "Times New Roman", serif; line-height: 1.09; letter-spacing: -.04em }
+html:lang(en) .intro, html:lang(en) footer { letter-spacing: 0 }
+body:has(dialog[open]) { overflow: hidden }
+dialog { width: min(820px, 92vw); max-height: 92svh; padding: 0; background: #201a27; color: var(--ivory); border: 1px solid #ffffff23; border-radius: 24px; box-shadow: 0 28px 100px #0006 }
+dialog::backdrop { background: #08060ec9; backdrop-filter: blur(10px) }
+.reader { display: grid; grid-template-columns: 39% 1fr; position: relative }
+.close { display: grid; place-items: center; position: absolute; top: 13px; right: 13px; width: 42px; height: 42px; background: #191320b0; border-radius: 50% }
+.portrait { width: 100%; height: 100%; object-fit: cover; object-position: 50% 26% }
+.story { padding: 52px 38px 42px; font-size: 1.025rem; line-height: 1.7; letter-spacing: -.025em }
+.eyebrow { font-size: .91rem; font-weight: 650; color: var(--lilac) }
+h2 { margin: 6px 0 17px; font: 700 1.95rem/1.35 "AppleMyungjo", "Noto Serif CJK KR", Georgia, serif; letter-spacing: -.045em }
+.opening { color: #d7cedf }
+blockquote { font-weight: 650; font-size: 1.15rem; margin-block: 16px 26px }
+.choices { display: grid; gap: 10px }
+.choices button { padding: 12px 16px; border-radius: 14px; background: #32283f; border: 1px solid #c7a2fb54; color: #eee4ff; text-align: left }
+.answer { color: #eddcff; outline: 0 }
+.again { margin-top: 16px; color: var(--lilac); text-decoration: underline; text-underline-offset: 5px; min-height: 44px }
+@media (hover: hover) {
+  .button:hover { transform: translateY(-2px) }
+  .install:hover { background: #e6d7ff }
+  .sample:hover, .choices button:hover, .close:hover { background: #49365d }
+}
+@media (prefers-reduced-motion: reduce) {
+  .button { transition: none }
+}
+@media (max-width: 1060px) {
+  .wrap { width: 89% }
+  .scenery img { object-position: 61% 35% }
+  h1 { font-size: clamp(2.95rem, 5.9vw, 3.8rem) }
+  .intro { font-size: 1.0625rem }
+  .button { padding-inline: 20px; min-height: 51px; font-size: .96rem }
+  .notice { align-items: start; flex-direction: column; gap: 6px }
+  footer { align-items: end; font-size: .9rem }
+}
+@media (max-width: 740px), (max-aspect-ratio: 5/6) {
+  .wrap { width: 88% }
+  header { min-height: 74px; padding-top: max(6px, env(safe-area-inset-top)) }
+  .logo img { width: clamp(134px, 30vw, 165px) }
+  .language button { min-width: 39px; font-size: .86rem }
+  .language svg { width: 17px }
+  .scenery { bottom: auto; height: 74%; max-height: 116vw; min-height: 445px }
+  .scenery img { object-position: 83% 30% }
+  .scenery::after { background: linear-gradient(180deg, #100d176b, transparent 22%, transparent 45%, #110e164d 58%, #110e16da 83%, var(--ink) 100%), linear-gradient(65deg, #110e16c2, transparent 63%) }
+  main { align-items: end; padding: clamp(208px, 31svh, 55vw) 0 40px }
+  .copy { width: 100% }
+  .product { font-size: 1.23rem; gap: 7px }
+  h1 { font-size: clamp(2.15rem, 9.15vw, 4.2rem); line-height: 1.32; margin-block: .41em .39em }
+  .intro { font-size: clamp(1rem, 3.9vw, 1.25rem); line-height: 1.68 }
+  .actions { gap: 10px; margin-top: 25px }
+  .button { min-height: 50px; gap: 7px; font-size: .94rem; padding: 0 17px }
+  .actions svg { width: 19px; height: 19px }
+  footer { flex-direction: column; align-items: start; gap: 18px; padding: 24px 0 max(24px, env(safe-area-inset-bottom)) }
+  .notice { gap: 9px }
+  .soon { font-size: .75rem }
+  .notice p { font-size: .915rem; line-height: 1.65; max-width: 28em }
+  small { font-size: .825rem }
+  .reader { display: block }
+  .portrait { height: clamp(118px, 24svh, 245px); object-position: 50% 29% }
+  .story { padding: 25px 23px 29px; font-size: 1rem }
+  h2 { font-size: 1.55rem; margin-bottom: 10px }
+  blockquote { font-size: 1.03rem; margin: 14px 0 18px }
+  .choices button { padding: 11px 13px }
+}
+@media (max-width: 480px) {
+  .actions { display: grid; grid-template-columns: 1.25fr 1fr }
+  .button { padding: 0 7px; font-size: clamp(.865rem, 3.72vw, 1rem) }
+  .actions:has(.sample[hidden]) { display: flex }
+  .actions:has(.sample[hidden]) a { padding-inline: 20px }
+}
+@media (max-width: 365px) {
+  .actions { grid-template-columns: 1fr }
+  .button { font-size: 1rem }
+  .intro span { display: inline }
+  .scenery { min-height: 375px }
+}
