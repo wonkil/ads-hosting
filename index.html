@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#0d0d12">
   <title>CrevaLab — 게임과 컴패니언 앱</title>
-  <meta name="description" content="크레바랩의 게임과 컴패니언 앱을 만나보세요. 스토리메이트, 삼국맞고, 내일은 펀치왕, 무드팝, Aiam, 하라고를 소개합니다.">
+  <meta name="description" content="크레바랩의 게임과 컴패니언 앱을 만나보세요. 삼국맞고, 내일은 펀치왕, 무드팝, 스토리메이트, Aiam, 하라고, 차세계 NEXT WORLD를 소개합니다.">
   <meta property="og:site_name" content="CrevaLab">
   <meta property="og:title" content="CrevaLab — 게임과 컴패니언 앱">
-  <meta property="og:description" content="크레바랩의 게임과 컴패니언 앱을 만나보세요. 스토리메이트, 삼국맞고, 내일은 펀치왕, 무드팝, Aiam, 하라고를 소개합니다.">
+  <meta property="og:description" content="크레바랩의 게임과 컴패니언 앱을 만나보세요. 삼국맞고, 내일은 펀치왕, 무드팝, 스토리메이트, Aiam, 하라고, 차세계 NEXT WORLD를 소개합니다.">
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.crevalab.com/images/samguk/hero-desktop.webp">
@@ -19,6 +19,7 @@
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <link rel="preload" href="/pretendard.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="/nextworld.css">
   <script defer src="/site.js"></script>
 </head>
 <body>
@@ -100,13 +101,28 @@
             <a class="button" href="/works/harago/" aria-label="하라고 자세히 보기">앱 살펴보기<svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
           </div>
         </div>
+      </article><article class="slide" data-id="nextworld" aria-hidden="true" inert>
+        <div class="scene scene-nextworld" aria-hidden="true"><picture><source media="(max-width:720px)" srcset="/images/nextworld/hero-mobile.webp"><img class="cover" alt="" src="/images/nextworld/hero-desktop.webp"></picture></div>
+        <div class="wrap hero-inner">
+          <div class="copy">
+            <p class="genre"><svg aria-hidden="true" class="icon i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M10 2Q11 11 20 12 11 13 10 22 9 13 0 12 9 11 10 2ZM19 0Q19.8 4 24 5 19.8 5.8 19 10 18.2 5.8 14 5 18.2 4 19 0Z"/></svg>SF · 1인칭 던전 RPG</p>
+            <h2 class="nw-mark"><img src="/images/nextworld/title-ko.png" width="427" height="240" alt=""><span><b>차세계</b> NEXT WORLD</span></h2>
+            <p class="lead"><span>2046년 서울, 괴물이 말을 걸었다!</span> <span>눈앞의 적과 싸울까, 동료로 맞을까!</span></p>
+            <a class="button" href="/works/nextworld/" aria-label="차세계 NEXT WORLD 자세히 보기">게임 살펴보기<svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+          </div>
+        </div>
       </article>
       <div class="wrap deck">
-        <div class="controls"><button type="button" class="circle" data-move="prev" aria-label="이전 작품"><svg aria-hidden="true" class="icon i-prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14.8 5-7 7 7 7"/></svg></button><button type="button" class="circle" data-move="next" aria-label="다음 작품"><svg aria-hidden="true" class="icon i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9.2 5 7 7-7 7"/></svg></button>
-          <div class="counter" aria-hidden="true"><b>01</b><span class="track"></span>06</div>
+        <div class="controls"><button type="button" class="circle" data-move="prev" aria-label="이전 작품"><svg aria-hidden="true" class="icon i-prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14.8 5-7 7 7 7"/></svg></button>
+          <button class="circle rotation" type="button" hidden aria-label="자동 전환 일시정지">
+            <svg class="clock" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" pathLength="100"/></svg>
+            <svg aria-hidden="true" class="icon i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="3.6" d="M8 5v14m8-14v14"/></svg><svg aria-hidden="true" class="icon i-watch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M6 3.5v17L20 12Z"/></svg>
+          </button>
+          <button type="button" class="circle" data-move="next" aria-label="다음 작품"><svg aria-hidden="true" class="icon i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9.2 5 7 7-7 7"/></svg></button>
+          <div class="counter" aria-hidden="true"><b>01</b><span class="track"></span>07</div>
         </div>
         <div class="previews" role="group" aria-label="작품 선택">
-          <button class="preview" data-index="0" aria-label="삼국맞고 · 천하통일" aria-pressed="true"><div class="scene scene-samguk" aria-hidden="true"><img class="cover" alt="" src="/images/samguk/icon.webp"></div></button><button class="preview" data-index="1" aria-label="내일은 펀치왕" aria-pressed="false"><div class="scene scene-punch" aria-hidden="true"><img class="cover" alt="" src="/games/punch-king/assets/kai.webp"></div></button><button class="preview" data-index="2" aria-label="무드팝" aria-pressed="false"><div class="scene scene-jelly" aria-hidden="true"><img class="cover" alt="" src="/moodpop/art/sprout.png"></div></button><button class="preview" data-index="3" aria-label="스토리메이트" aria-pressed="false"><div class="scene scene-storymate" aria-hidden="true"><img class="cover" alt="" src="/images/fox.webp"></div></button><button class="preview" data-index="4" aria-label="Aiam" aria-pressed="false"><div class="scene scene-aiam" aria-hidden="true"><img class="cover" alt="" src="/images/aiam-sunset.webp"></div></button><button class="preview" data-index="5" aria-label="하라고" aria-pressed="false"><div class="scene scene-harago" aria-hidden="true"><img class="cover" alt="" src="/images/harago.png"></div></button>
+          <button class="preview" data-index="0" aria-label="삼국맞고 · 천하통일" aria-pressed="true"><div class="scene scene-samguk" aria-hidden="true"><img class="cover" alt="" src="/images/samguk/icon.webp"></div></button><button class="preview" data-index="1" aria-label="내일은 펀치왕" aria-pressed="false"><div class="scene scene-punch" aria-hidden="true"><img class="cover" alt="" src="/games/punch-king/assets/kai.webp"></div></button><button class="preview" data-index="2" aria-label="무드팝" aria-pressed="false"><div class="scene scene-jelly" aria-hidden="true"><img class="cover" alt="" src="/moodpop/art/sprout.png"></div></button><button class="preview" data-index="3" aria-label="스토리메이트" aria-pressed="false"><div class="scene scene-storymate" aria-hidden="true"><img class="cover" alt="" src="/images/fox.webp"></div></button><button class="preview" data-index="4" aria-label="Aiam" aria-pressed="false"><div class="scene scene-aiam" aria-hidden="true"><img class="cover" alt="" src="/images/aiam-sunset.webp"></div></button><button class="preview" data-index="5" aria-label="하라고" aria-pressed="false"><div class="scene scene-harago" aria-hidden="true"><img class="cover" alt="" src="/images/harago.png"></div></button><button class="preview" data-index="6" aria-label="차세계 NEXT WORLD" aria-pressed="false"><div class="scene scene-nextworld" aria-hidden="true"><img class="cover" alt="" src="/images/nextworld/icon.webp"></div></button>
         </div>
       </div>
       <div role="status" class="sr" id="announce"></div>
@@ -135,6 +151,9 @@
     </a><a class="tile" data-type="app" href="/works/harago/">
       <div class="art"><div class="scene scene-harago" aria-hidden="true"><img class="buddy" alt="" src="/images/harago.png"></div></div>
       <div class="tile-label"><div><h3>하라고</h3><p>일상 · 행동 코칭</p></div><svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
+    </a><a class="tile" data-type="game" href="/works/nextworld/">
+      <div class="art"><div class="scene scene-nextworld" aria-hidden="true"><img class="cover" alt="" src="/images/nextworld/card.webp" loading="lazy"></div></div>
+      <div class="tile-label"><div><h3>차세계 NEXT WORLD</h3><p>SF · 1인칭 던전 RPG</p></div><svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
     </a></div>
       <p id="results" role="status" class="sr"></p>
     </section><section class="studio" id="studio" aria-labelledby="about">
@@ -160,7 +179,7 @@
   <footer>
     <div class="wrap">
       <a class="brand-link" href="/"><span class="brand-frame"><img class="brand" src="/images/crevalab.png" alt="Creva Lab" width="1200" height="300"></span></a>
-      <small>© 2026 CrevaLab</small>
+      <small>© 2027 CrevaLab</small>
       <a class="circle" href="#top" aria-label="맨 위로"><svg aria-hidden="true" class="icon i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 15 7-7 7 7"/></svg></a>
     </div>
   </footer>

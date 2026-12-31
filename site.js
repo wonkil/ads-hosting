@@ -37,10 +37,55 @@ const showcase = one('.showcase');
 if (showcase) {
   const slides = many('.slide');
   const previews = many('.preview');
-  let active = 0;
-  function selectSlide(index) {
+  const rotation = one('.rotation');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const canRotate = slides.length > 1 && !!rotation?.animate;
+  const duration = 7000;
+  let active = -1;
+  let paused = motion.matches;
+  let inView = !('IntersectionObserver' in window);
+  let hovering = false;
+  let start;
+  let clock, zoom;
+
+  const held = () => paused || !inView || document.hidden || hovering || start ||
+    languages.open || nav.classList.contains('open') || showcase.querySelector('.slide :focus');
+
+  // The same timeline drives the countdown ring and the slide change.
+  function syncPlayback() {
+    if (!canRotate) return;
+    rotation.dataset.paused = String(paused);
+    rotation.setAttribute('aria-label', paused
+      ? (english ? 'Play slideshow' : '자동 전환 재생')
+      : (english ? 'Pause slideshow' : '자동 전환 일시정지'));
+    const hold = held();
+    for (const anim of [clock, zoom]) {
+      if (!anim) continue;
+      if (hold) anim.pause();
+      else if (anim.playState !== 'running') anim.play();
+    }
+  }
+  function startSlide() {
+    if (!canRotate) return;
+    clock?.cancel();
+    zoom?.cancel();
+    clock = rotation.querySelector('circle').animate(
+      {strokeDashoffset: [100, 0]}, {duration, fill: 'both'}
+    );
+    clock.onfinish = event => {
+      if (event.target === clock && clock.playState === 'finished' && !held()) selectSlide(active + 1, false);
+    };
+    zoom = motion.matches ? null : slides[active].querySelector('.scene').animate(
+      {transform: ['scale(1.045)', 'scale(1)']}, {duration, easing: 'ease-out', fill: 'both'}
+    );
+    syncPlayback();
+  }
+  function selectSlide(index, manual = true) {
     const n = (index + slides.length) % slides.length;
-    if (n === active) return;
+    if (n === active) {
+      if (clock) clock.currentTime = 0;
+      return;
+    }
     slides.forEach((slide, i) => {
       slide.inert = i !== n;
       slide.setAttribute('aria-hidden', String(i !== n));
@@ -56,11 +101,43 @@ if (showcase) {
     }
     one('.counter b').textContent = String(n + 1).padStart(2, '0');
     one('.track').style.setProperty('--progress', (n + 1) / slides.length * 100 + '%');
-    one('#announce').textContent = previews[n].getAttribute('aria-label');
+    if (manual) one('#announce').textContent = previews[n].getAttribute('aria-label');
+    startSlide();
   }
   const requestedWork = new URLSearchParams(location.search).get('work');
   const initialSlide = slides.findIndex(s => s.dataset.id === requestedWork);
-  if (initialSlide > 0) selectSlide(initialSlide);
+  selectSlide(Math.max(0, initialSlide), false);
+  if (canRotate) {
+    rotation.hidden = false;
+    rotation.addEventListener('click', () => {
+      paused = !paused;
+      syncPlayback();
+    });
+    motion.addEventListener('change', () => {
+      paused = motion.matches;
+      startSlide();
+    });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => {
+        inView = entry.isIntersecting;
+        syncPlayback();
+      }).observe(showcase);
+    }
+    document.addEventListener('visibilitychange', syncPlayback);
+    languages.addEventListener('toggle', syncPlayback);
+    new MutationObserver(syncPlayback).observe(nav, {attributes:true, attributeFilter:['class']});
+    for (const item of many('.slide .button, .preview, [data-move]')) {
+      item.addEventListener('pointerenter', e => {
+        if (e.pointerType === 'mouse') { hovering = true; syncPlayback(); }
+      });
+      item.addEventListener('pointerleave', () => { hovering = false; syncPlayback(); });
+    }
+    showcase.addEventListener('focusin', e => {
+      if (!rotation.contains(e.target) && e.target.matches(':focus-visible')) paused = true;
+      syncPlayback();
+    });
+    showcase.addEventListener('focusout', () => queueMicrotask(syncPlayback));
+  }
   previews.forEach((preview,i) => preview.addEventListener('click', () => selectSlide(i)));
   many('[data-move]').forEach(btn => btn.addEventListener('click', () =>
     selectSlide(active + (btn.dataset.move === 'prev' ? -1 : 1))
@@ -71,16 +148,18 @@ if (showcase) {
     selectSlide(active + (event.key === 'ArrowLeft' ? -1 : 1));
     if (!event.target.closest('[data-move]')) previews[active].focus({ preventScroll: true });
   });
-  let start;
   showcase.addEventListener('touchstart', e => {
     start = e.touches.length === 1 ? e.touches[0] : null;
+    syncPlayback();
   }, {passive:true});
+  showcase.addEventListener('touchcancel', () => { start = null; syncPlayback(); }, {passive:true});
   showcase.addEventListener('touchend', e => {
     if (!start) return;
     const dx = e.changedTouches[0].clientX - start.clientX;
     const dy = e.changedTouches[0].clientY - start.clientY;
     start = null;
     if (Math.abs(dx) > Math.max(50, Math.abs(dy) * 1.5)) selectSlide(active + (dx < 0 ? 1 : -1));
+    syncPlayback();
   }, {passive:true});
 
   const filters = many('.tabs button');
@@ -104,8 +183,8 @@ if (popup) {
       e.preventDefault();
       const image = popup.querySelector('img');
       image.src = link.href;
-      image.alt = link.dataset.caption || link.querySelector('img').alt;
-      popup.querySelector('p').textContent = image.alt;
+      image.alt = link.querySelector('img')?.alt || link.dataset.caption;
+      popup.querySelector('p').textContent = link.dataset.caption || image.alt;
       popup.showModal();
     });
   }

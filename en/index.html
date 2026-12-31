@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#0d0d12">
   <title>CrevaLab — Games & Companion Apps</title>
-  <meta name="description" content="Explore games and companion apps by CrevaLab, from interactive stories and card battles to three-minute everyday challenges.">
+  <meta name="description" content="Discover CrevaLab games and companion apps, from the dungeons of NEXT WORLD to interactive stories and three-minute everyday challenges.">
   <meta property="og:site_name" content="CrevaLab">
   <meta property="og:title" content="CrevaLab — Games & Companion Apps">
-  <meta property="og:description" content="Explore games and companion apps by CrevaLab, from interactive stories and card battles to three-minute everyday challenges.">
+  <meta property="og:description" content="Discover CrevaLab games and companion apps, from the dungeons of NEXT WORLD to interactive stories and three-minute everyday challenges.">
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.crevalab.com/images/samguk/hero-desktop.webp">
@@ -19,6 +19,7 @@
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <link rel="preload" href="/pretendard.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="/nextworld.css">
   <script defer src="/site.js"></script>
 </head>
 <body>
@@ -100,13 +101,28 @@
             <a class="button" href="/en/works/harago/" aria-label="Harago details">Explore app<svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
           </div>
         </div>
+      </article><article class="slide" data-id="nextworld" aria-hidden="true" inert>
+        <div class="scene scene-nextworld" aria-hidden="true"><picture><source media="(max-width:720px)" srcset="/images/nextworld/hero-mobile.webp"><img class="cover" alt="" src="/images/nextworld/hero-desktop.webp"></picture></div>
+        <div class="wrap hero-inner">
+          <div class="copy">
+            <p class="genre"><svg aria-hidden="true" class="icon i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M10 2Q11 11 20 12 11 13 10 22 9 13 0 12 9 11 10 2ZM19 0Q19.8 4 24 5 19.8 5.8 19 10 18.2 5.8 14 5 18.2 4 19 0Z"/></svg>Sci-fi · Dungeon RPG</p>
+            <h2 class="nw-mark"><img src="/images/nextworld/title-ko.png" width="427" height="240" alt=""><span>NEXT WORLD</span></h2>
+            <p class="lead"><span>Seoul, 2046. The monster speaks first!</span> <span>Fight it or bring it to your side?</span></p>
+            <a class="button" href="/en/works/nextworld/" aria-label="NEXT WORLD details">Explore game<svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+          </div>
+        </div>
       </article>
       <div class="wrap deck">
-        <div class="controls"><button type="button" class="circle" data-move="prev" aria-label="Previous title"><svg aria-hidden="true" class="icon i-prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14.8 5-7 7 7 7"/></svg></button><button type="button" class="circle" data-move="next" aria-label="Next title"><svg aria-hidden="true" class="icon i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9.2 5 7 7-7 7"/></svg></button>
-          <div class="counter" aria-hidden="true"><b>01</b><span class="track"></span>06</div>
+        <div class="controls"><button type="button" class="circle" data-move="prev" aria-label="Previous title"><svg aria-hidden="true" class="icon i-prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14.8 5-7 7 7 7"/></svg></button>
+          <button class="circle rotation" type="button" hidden aria-label="Pause slideshow">
+            <svg class="clock" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" pathLength="100"/></svg>
+            <svg aria-hidden="true" class="icon i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="3.6" d="M8 5v14m8-14v14"/></svg><svg aria-hidden="true" class="icon i-watch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M6 3.5v17L20 12Z"/></svg>
+          </button>
+          <button type="button" class="circle" data-move="next" aria-label="Next title"><svg aria-hidden="true" class="icon i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9.2 5 7 7-7 7"/></svg></button>
+          <div class="counter" aria-hidden="true"><b>01</b><span class="track"></span>07</div>
         </div>
         <div class="previews" role="group" aria-label="Select a title">
-          <button class="preview" data-index="0" aria-label="Three Kingdoms Matgo" aria-pressed="true"><div class="scene scene-samguk" aria-hidden="true"><img class="cover" alt="" src="/images/samguk/icon.webp"></div></button><button class="preview" data-index="1" aria-label="Punch King" aria-pressed="false"><div class="scene scene-punch" aria-hidden="true"><img class="cover" alt="" src="/games/punch-king/assets/kai.webp"></div></button><button class="preview" data-index="2" aria-label="MoodPop" aria-pressed="false"><div class="scene scene-jelly" aria-hidden="true"><img class="cover" alt="" src="/moodpop/art/sprout.png"></div></button><button class="preview" data-index="3" aria-label="Storymate" aria-pressed="false"><div class="scene scene-storymate" aria-hidden="true"><img class="cover" alt="" src="/images/fox.webp"></div></button><button class="preview" data-index="4" aria-label="Aiam" aria-pressed="false"><div class="scene scene-aiam" aria-hidden="true"><img class="cover" alt="" src="/images/aiam-sunset.webp"></div></button><button class="preview" data-index="5" aria-label="Harago" aria-pressed="false"><div class="scene scene-harago" aria-hidden="true"><img class="cover" alt="" src="/images/harago.png"></div></button>
+          <button class="preview" data-index="0" aria-label="Three Kingdoms Matgo" aria-pressed="true"><div class="scene scene-samguk" aria-hidden="true"><img class="cover" alt="" src="/images/samguk/icon.webp"></div></button><button class="preview" data-index="1" aria-label="Punch King" aria-pressed="false"><div class="scene scene-punch" aria-hidden="true"><img class="cover" alt="" src="/games/punch-king/assets/kai.webp"></div></button><button class="preview" data-index="2" aria-label="MoodPop" aria-pressed="false"><div class="scene scene-jelly" aria-hidden="true"><img class="cover" alt="" src="/moodpop/art/sprout.png"></div></button><button class="preview" data-index="3" aria-label="Storymate" aria-pressed="false"><div class="scene scene-storymate" aria-hidden="true"><img class="cover" alt="" src="/images/fox.webp"></div></button><button class="preview" data-index="4" aria-label="Aiam" aria-pressed="false"><div class="scene scene-aiam" aria-hidden="true"><img class="cover" alt="" src="/images/aiam-sunset.webp"></div></button><button class="preview" data-index="5" aria-label="Harago" aria-pressed="false"><div class="scene scene-harago" aria-hidden="true"><img class="cover" alt="" src="/images/harago.png"></div></button><button class="preview" data-index="6" aria-label="NEXT WORLD" aria-pressed="false"><div class="scene scene-nextworld" aria-hidden="true"><img class="cover" alt="" src="/images/nextworld/icon.webp"></div></button>
         </div>
       </div>
       <div role="status" class="sr" id="announce"></div>
@@ -135,6 +151,9 @@
     </a><a class="tile" data-type="app" href="/en/works/harago/">
       <div class="art"><div class="scene scene-harago" aria-hidden="true"><img class="buddy" alt="" src="/images/harago.png"></div></div>
       <div class="tile-label"><div><h3>Harago</h3><p>Everyday coaching</p></div><svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
+    </a><a class="tile" data-type="game" href="/en/works/nextworld/">
+      <div class="art"><div class="scene scene-nextworld" aria-hidden="true"><img class="cover" alt="" src="/images/nextworld/card.webp" loading="lazy"></div></div>
+      <div class="tile-label"><div><h3>NEXT WORLD</h3><p>Sci-fi · Dungeon RPG</p></div><svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
     </a></div>
       <p id="results" role="status" class="sr"></p>
     </section><section class="studio" id="studio" aria-labelledby="about">
@@ -160,7 +179,7 @@
   <footer>
     <div class="wrap">
       <a class="brand-link" href="/en/"><span class="brand-frame"><img class="brand" src="/images/crevalab.png" alt="Creva Lab" width="1200" height="300"></span></a>
-      <small>© 2026 CrevaLab</small>
+      <small>© 2027 CrevaLab</small>
       <a class="circle" href="#top" aria-label="Back to top"><svg aria-hidden="true" class="icon i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 15 7-7 7 7"/></svg></a>
     </div>
   </footer>

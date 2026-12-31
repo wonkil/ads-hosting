@@ -1,0 +1,111 @@
+/* Load after /site.css. RPG Master 128, ICE_BLUE theme. */
+[data-id="nextworld"], [data-active="nextworld"], .nw-story, .nw-gallery, .nw-reader {
+  --nw-ink: #070f23;
+  --nw-panel: #061d32;
+  --nw-raised: #0c314b;
+  --nw-text: #ffffff;
+  --nw-muted: #c2eaff;
+  --nw-highlight: #b6ffff;
+  --tint: #74e8ed;
+}
+.scene-nextworld img, .nw-mark img, .nw-story img, .nw-reader img { image-rendering: pixelated }
+.nw-gallery img, .nw-lightbox img { image-rendering: auto }
+[data-id="nextworld"] > .scene { background: var(--nw-ink) }
+[data-id="nextworld"] .copy .nw-mark {
+  margin: 12px 0 19px;
+  width: fit-content;
+  font: 780 clamp(1rem,1.5vw,1.55rem)/1.3 Pretendard, "Malgun Gothic", sans-serif;
+  letter-spacing: .17em;
+  color: var(--nw-text);
+}
+.nw-mark img { width: clamp(220px,19vw,312px); margin: 0 0 2px }
+.nw-mark span { display: block; text-align: center; white-space: nowrap }
+.nw-mark b { letter-spacing: -.015em; font-weight: 650; padding-right: .42em }
+[data-id="nextworld"] .lead span:first-child {
+  display: block; font-weight: 730; font-size: 1.19em; color: var(--nw-text); margin-bottom: 2px
+}
+[data-id="nextworld"] .lead span { text-wrap: balance }
+[data-id="nextworld"] .button { margin-top: 24px }
+.detail-top[data-id="nextworld"] .back { margin-bottom: 17px }
+.detail-top[data-id="nextworld"] .hero-inner { padding-top: var(--nav); padding-bottom: 28px }
+.nw-story { padding-block: clamp(36px,5vw,76px); gap: 7%; align-items: center }
+.nw-story h2 { text-wrap: balance; letter-spacing: -.04em }
+.nw-story .features { gap: 23px }
+.nw-story .features h3 { color: var(--tint) }
+.nw-story img { width: 100%; height: clamp(120px,11vw,185px); object-fit: cover; object-position: center 36%; border-radius: 12px; margin-top: 22px }
+.nw-gallery > div { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 32px 20px }
+.nw-gallery figure { margin: 0; min-width: 0 }
+.nw-gallery h2 span { display: block; color: var(--tint); font-size: 1rem; margin-bottom: 6px; letter-spacing: normal }
+.nw-gallery h2, .nw-story h3, .nw-gallery figcaption { text-wrap: balance; word-break: keep-all }
+.nw-gallery img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; border-radius: 12px }
+.nw-gallery .enlarge { display: block; overflow: hidden; border-radius: 12px }
+.nw-gallery .enlarge:is(:hover,:focus-visible) { outline: 2px solid var(--tint) }
+.nw-gallery figcaption { margin-top: 10px }
+.nw-gallery h2 { margin-bottom: clamp(18px, 2vw, 26px) }
+.nw-reader { background: var(--nw-ink); width: min(890px,92vw) }
+.nw-reader[open] { grid-template-columns: 43% 1fr }
+.nw-reader img { object-position: center; max-height: none }
+.nw-reader .story { padding: 48px 32px 34px }
+.nw-reader h2 { color: var(--tint); font-size: 1.45rem }
+.nw-reader p { color: var(--nw-muted) }
+.nw-reader .story button { background: var(--nw-panel); color: var(--nw-text); border-color: var(--nw-raised) }
+.nw-reader .story button:hover, .nw-reader .story button:focus-visible { background: var(--nw-raised); border-color: var(--tint) }
+.nw-reader .reply p { color: var(--nw-highlight) }
+
+@media (min-width:721px) {
+  .nw-reader img {
+    height: auto; aspect-ratio: 10/11; align-self: center;
+    mask-image: linear-gradient(transparent, #000 12% 91%, transparent);
+  }
+  [data-id="nextworld"] > .scene picture {
+    width: min(63%,1550px); margin-left: auto;
+    mask-image: linear-gradient(90deg,transparent,#000 32%);
+  }
+  .slide[data-id="nextworld"]::after, .detail-top[data-id="nextworld"]::before {
+    background: linear-gradient(90deg,var(--nw-ink) 6%,transparent 64%);
+  }
+  [data-id="nextworld"] .lead { max-width: 46vw }
+  .detail-top[data-id="nextworld"] { min-height: 570px }
+  .slide[data-id="nextworld"] .nw-mark img { width: clamp(194px,18vw,296px) }
+}
+@media (min-width:721px) and (max-width:1050px) {
+  [data-id="nextworld"] .copy { max-width: 53% }
+  [data-id="nextworld"] .lead { max-width: 44vw; font-size: 1rem }
+  [data-id="nextworld"] .lead span:first-child { font-size: 1.1em }
+  [data-id="nextworld"] .genre { font-size: .94rem }
+  [data-id="nextworld"] .actions { gap: 8px }
+  [data-id="nextworld"] .actions .button { padding: 0 15px; font-size: .9rem; gap: 7px }
+}
+@media (max-width:1159px) {
+  .nw-gallery > div { grid-template-columns: repeat(2,minmax(0,1fr)) }
+}
+@media (max-width:720px) {
+  [data-id="nextworld"] > .scene { height: 67%; bottom: auto }
+  [data-id="nextworld"] > .scene img { object-position: center 40% }
+  .slide[data-id="nextworld"]::after, .detail-top[data-id="nextworld"]::before {
+    background: linear-gradient(180deg,transparent 27%,#070f2366 44%,#070f23e6 57%,var(--base) 67%);
+  }
+  [data-id="nextworld"] .copy .nw-mark { margin: 8px 0 12px; font-size: .9rem }
+  .nw-mark img, .slide[data-id="nextworld"] .nw-mark img { width: clamp(152px,43vw,192px) }
+  [data-id="nextworld"] .genre { font-size: .87rem }
+  [data-id="nextworld"] .lead { max-width: 100%; font-size: clamp(.93rem,3.9vw,1.06rem) }
+  [data-id="nextworld"] .lead span:first-child { font-size: 1.13em }
+  [data-id="nextworld"] .button { margin-top: 18px }
+  .detail-top[data-id="nextworld"] { min-height: 625px }
+  .detail-top[data-id="nextworld"] .back { top: 70px }
+  .nw-story { gap: 26px; padding-top: 24px }
+  .nw-story img { height: auto; aspect-ratio: 2.6; margin-top: 18px }
+  .nw-gallery > div { grid-template-columns: 1fr; row-gap: 24px }
+  .nw-gallery h2 span { font-size: .9rem }
+  .nw-reader[open] { grid-template-columns: 1fr }
+  .nw-reader img { height: clamp(108px,24svh,210px); object-position: center 62% }
+  .nw-reader .story { padding: 20px }
+  .nw-reader .story button { padding: 10px 12px }
+  .nw-reader strong { margin: 14px 0 }
+}
+@media (max-width:380px) {
+  [data-id="nextworld"] .genre { font-size: .79rem; gap: 5px }
+  [data-id="nextworld"] .actions { gap: 7px }
+  [data-id="nextworld"] .actions .button { padding-inline: 11px; font-size: .84rem }
+  [data-id="nextworld"] .lead { font-size: .91rem }
+}
