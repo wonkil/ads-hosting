@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0.1" y2="1">
+      <stop stop-color="#111240"/><stop offset=".46" stop-color="#384998"/><stop offset=".73" stop-color="#ba83dc"/><stop offset=".86" stop-color="#ffa587"/><stop offset="1" stop-color="#ffce94"/>
+    </linearGradient>
+    <linearGradient id="tail"><stop stop-color="#fff"/><stop offset="1" stop-color="#99defd" stop-opacity="0"/></linearGradient>
+    <pattern id="stars" width="368" height="229" patternUnits="userSpaceOnUse">
+      <path fill="#fff" d="M81 85h3v3h-3zm35-60h2v2h-2zm114 113h5v5h-5zm98 73h3v3h-3zM52 177h3v3h-3zM270 24h3v3h-3zM16 5h4v4h-4zM179 195h2v2h-2zM344 77h2v2h-2zM205 43h2v2h-2zM147 118h3v3h-3z"/>
+    </pattern>
+    <path id="shine" fill="#fff" d="M-3-15h6v12h12v6H3v12h-6V3h-12v-6h12z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1000v560H0z"/>
+  <path fill="url(#stars)" d="M0 0h1000v400H0z"/>
+  <path fill="url(#tail)" transform="rotate(-26 491 167)" d="M491 167l333-7v8l-333 5z"/>
+  <use href="#shine" x="491" y="170"/><use href="#shine" x="273" y="89"/>
+  <use href="#shine" x="818" y="273"/>
+  <path fill="#ffedd2" d="M735 95h36v9h17v12h11v19h8v38h-8v16h-11v12h-17v8h-36v-8h-17v-12h-12v-16h-8v-38h8v-19h12v-12h17z"/>
+  <path fill="#fdd9ec" opacity=".5" d="M116 330h101v-16h86v16h46v7h-233zm470-80h102v-12h26v-11h48v11h26v12h60v8H586zM0 235h80v13h39v8H0zm748 108h58v-10h87v-11h66v-14h41v49H748z"/>
+  <path fill="#675195" d="M0 340h90v26h48v18h88v13h43v21h167v4h97v-15h51v-33h65v24h93v-25h50v-20h55v34h153v175H0z"/>
+  <path fill="#413771" d="M0 305h44v40h37v51h68v-24h40v65h29v-25h34v26h74v16h98v-29h195v-10h140v-51h48v32h74v-60h19v-43h8v43h17v46h75v178H0z"/>
+  <path fill="#191b41" d="M0 388h81v32h29v19h53v35h111v18h176v12h130v-14h58v-17h78v-19h80v-27h79v-12h60v-32h65v177H0z"/>
+  <path fill="#f9b8ac" d="M20 358h8v16h-8zm119 36h7v9h-7zm23 0h7v9h-7zm618-20h9v12h-9zm0 24h9v12h-9zm128-44h8v12h-8zm-33 52h6v8h-6zm-437 29h8v10h-8zm19 0h8v10h-8zm19 0h8v10h-8z"/>
+</svg>

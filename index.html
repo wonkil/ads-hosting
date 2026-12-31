@@ -2,91 +2,167 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#140f18">
-  <title>CrevaLab | 크레바랩 — 스토리메이트</title>
-  <meta name="description" content="게임과 컴패니언 앱을 만드는 크레바랩입니다. 스토리메이트에서 AI 캐릭터와 대화하며 당신만의 이야기를 만들어 보세요.">
-  <link rel="canonical" href="https://www.crevalab.com/">
-  <meta property="og:type" content="website">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d0d12">
+  <title>CrevaLab — 게임과 컴패니언 앱</title>
+  <meta name="description" content="크레바랩의 게임과 컴패니언 앱을 만나보세요. 스토리메이트, 삼국맞고, 내일은 펀치왕, 무드팝, Aiam, 하라고를 소개합니다.">
   <meta property="og:site_name" content="CrevaLab">
-  <meta property="og:url" content="https://www.crevalab.com/">
-  <meta property="og:title" content="크레바랩 — 스토리메이트">
-  <meta property="og:description" content="비 오는 날, 여우비의 찻집에서 당신의 첫마디로 이야기가 시작됩니다.">
-  <meta property="og:image" content="https://www.crevalab.com/assets/share.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="스토리메이트 첫 장면, 여우비의 찻집">
+  <meta property="og:title" content="CrevaLab — 게임과 컴패니언 앱">
+  <meta property="og:description" content="크레바랩의 게임과 컴패니언 앱을 만나보세요. 스토리메이트, 삼국맞고, 내일은 펀치왕, 무드팝, Aiam, 하라고를 소개합니다.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="assets/crevalab.svg">
-  <link rel="preload" href="assets/hero.webp" as="image" fetchpriority="high">
-  <link rel="preload" href="assets/display.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/home.css">
-  <script src="assets/home.js" defer></script>
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://www.crevalab.com/images/samguk/hero-desktop.webp">
+  <link rel="alternate" hreflang="ko" href="https://www.crevalab.com/">
+    <link rel="alternate" hreflang="en" href="https://www.crevalab.com/en/">
+    <link rel="canonical" href="https://www.crevalab.com/">
+    <meta property="og:url" content="https://www.crevalab.com/">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/pretendard.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/site.css">
+  <script defer src="/site.js"></script>
 </head>
 <body>
-  <div class="stage">
-    <div class="scenery" aria-hidden="true">
-      <img src="assets/hero.webp" width="1920" height="1072" fetchpriority="high" alt="">
-    </div>
-    <header class="wrap">
-      <a href="./" class="logo"><img src="assets/crevalab.png" width="1200" height="300" alt="Creva Lab"></a>
-      <div class="language" role="group" aria-label="Language" hidden>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg>
-        <button type="button" lang="ko" aria-label="한국어" aria-pressed="true">KO</button>
-        <span aria-hidden="true"></span>
-        <button type="button" lang="en" aria-label="English" aria-pressed="false">EN</button>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header class="mast" id="top">
+    <div class="wrap mast-inner">
+      <a class="brand-link" href="/"><span class="brand-frame"><img class="brand" src="/images/crevalab.png" alt="Creva Lab" width="1200" height="300"></span></a>
+      <nav id="main-nav" aria-label="주 메뉴">
+        <a href="/#home" aria-current="location">홈</a><a href="/#works">게임과 앱</a><a href="/#studio">스튜디오</a>
+      </nav>
+      <div class="header-tools">
+        <details class="languages">
+          <summary aria-label="언어 선택, 한국어"><svg aria-hidden="true" class="icon i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg>KO<svg aria-hidden="true" class="icon i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div><a lang="ko" href="/" aria-current="page">한국어</a><a lang="en" href="/en/">English</a></div>
+        </details>
+        <button class="open-nav" aria-label="메뉴" aria-expanded="false" aria-controls="main-nav"><svg aria-hidden="true" class="icon i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg aria-hidden="true" class="icon i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
       </div>
-    </header>
-    <main class="wrap">
-      <div class="copy">
-        <div class="product"><img src="assets/mark.svg" alt="" width="32" height="32">Storymate</div>
-        <h1><span data-en="Your first words">당신의 첫마디로,</span><br><em data-en="begin the story.">이야기가 시작된다.</em></h1>
-        <p class="intro"><span data-en="Meet AI characters in Storymate.">스토리메이트에서 AI 캐릭터와 대화하고,</span>
-          <span data-en="Every choice you make shapes what happens next.">선택에 따라 달라지는 결말을 만나보세요.</span></p>
-        <div class="actions">
-          <a class="button install" href="https://play.google.com/store/apps/details?id=com.crevalab.storymate&amp;hl=ko" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.1v17.8L13 12 4 3.1ZM5.5 2l8.7 8.7 2.7-2.6L5.5 2Zm12.9 7L15.5 12l2.9 3 3.4-1.9c.8-.5.8-1.7 0-2.2L18.4 9Zm-1.5 6.9-2.7-2.6L5.5 22l11.4-6.1Z"/></svg>
-            <span data-en="Get it on Google Play">Google Play에서 받기</span>
-          </a>
-          <button type="button" class="button sample" aria-haspopup="dialog" hidden>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6a13 13 0 0 0-10-1v14a13 13 0 0 1 10 1 13 13 0 0 1 10-1V5a13 13 0 0 0-10 1Zm0 0v14"/></svg>
-            <span data-en="Try a scene">첫 장면 체험</span>
-          </button>
+    </div>
+  </header>
+  <main id="main"><section id="home" class="showcase" data-active="samguk" aria-label="추천 작품" aria-roledescription="슬라이드 쇼">
+      <h1 class="sr">CrevaLab — 게임과 컴패니언 앱</h1>
+      <article class="slide" data-id="samguk" aria-hidden="false">
+        <div class="scene scene-samguk" aria-hidden="true"><picture><source media="(max-width:720px)" srcset="/images/samguk/hero-mobile.webp"><img class="cover" alt="" src="/images/samguk/hero-desktop.webp" fetchpriority="high"></picture></div>
+        <div class="wrap hero-inner">
+          <div class="copy">
+            <p class="genre"><svg aria-hidden="true" class="icon i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M10 2Q11 11 20 12 11 13 10 22 9 13 0 12 9 11 10 2ZM19 0Q19.8 4 24 5 19.8 5.8 19 10 18.2 5.8 14 5 18.2 4 19 0Z"/></svg>전략 · 카드<span>출시 준비 중</span></p>
+            <h2><img class="signature" src="/images/samguk/title-ko.png" width="2048" height="608" alt="삼국맞고 · 천하통일"></h2>
+            <p class="lead"><span>화투 한 판에 천하를 걸다.</span> <span>삼국지 장수 50명과 겨루고 나만의 고을을 키워 보세요.</span></p>
+            <a class="button" href="/works/samguk/" aria-label="삼국맞고 자세히 보기">게임 살펴보기<svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article><article class="slide" data-id="punch" aria-hidden="true" inert>
+        <div class="scene scene-punch" aria-hidden="true"><img src="/games/punch-king/assets/kai.webp" alt="" class="boxer"></div>
+        <div class="wrap hero-inner">
+          <div class="copy">
+            <p class="genre"><svg aria-hidden="true" class="icon i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M10 2Q11 11 20 12 11 13 10 22 9 13 0 12 9 11 10 2ZM19 0Q19.8 4 24 5 19.8 5.8 19 10 18.2 5.8 14 5 18.2 4 19 0Z"/></svg>스포츠 · 액션<span>출시 준비 중</span></p>
+            <h2>내일은 펀치왕</h2>
+            <p class="lead"><span>30초 안에 승부를 내세요.</span> <span>빈틈을 노려 잽, 막아 낸 순간에 반격!</span></p>
+            <a class="button" href="/works/punch/" aria-label="내일은 펀치왕 자세히 보기">게임 살펴보기<svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article><article class="slide" data-id="jelly" aria-hidden="true" inert>
+        <div class="scene scene-jelly" aria-hidden="true"><span class="meadow"></span><span class="cats"><i></i><i></i><i></i></span></div>
+        <div class="wrap hero-inner">
+          <div class="copy">
+            <p class="genre"><svg aria-hidden="true" class="icon i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M10 2Q11 11 20 12 11 13 10 22 9 13 0 12 9 11 10 2ZM19 0Q19.8 4 24 5 19.8 5.8 19 10 18.2 5.8 14 5 18.2 4 19 0Z"/></svg>캐주얼 · 퍼즐<span>출시 준비 중</span></p>
+            <h2>무드팝</h2>
+            <p class="lead"><span>톡, 젤리를 터뜨리면 내 정원에 꽃이 펴요.</span> <span>오늘의 꽃다발로 나만의 정원을 꾸며 보세요.</span></p>
+            <a class="button" href="/works/jelly/" aria-label="무드팝 자세히 보기">게임 살펴보기<svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article><article class="slide" data-id="storymate" aria-hidden="true" inert>
+        <div class="scene scene-storymate" aria-hidden="true"><img class="cover" alt="" src="/images/storymate.webp"></div>
+        <div class="wrap hero-inner">
+          <div class="copy">
+            <p class="genre"><svg aria-hidden="true" class="icon i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M10 2Q11 11 20 12 11 13 10 22 9 13 0 12 9 11 10 2ZM19 0Q19.8 4 24 5 19.8 5.8 19 10 18.2 5.8 14 5 18.2 4 19 0Z"/></svg>AI 인터랙티브 스토리</p>
+            <h2>스토리메이트</h2>
+            <p class="lead"><span>AI 캐릭터와 대화하고, 당신의 선택으로</span> <span>세상에 하나뿐인 이야기를 완성하세요.</span></p>
+            <a class="button" href="/works/storymate/" aria-label="스토리메이트 자세히 보기">앱 살펴보기<svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article><article class="slide" data-id="aiam" aria-hidden="true" inert>
+        <div class="scene scene-aiam" aria-hidden="true"><img class="cover" alt="" src="/images/aiam-sunset.webp"></div>
+        <div class="wrap hero-inner">
+          <div class="copy">
+            <p class="genre"><svg aria-hidden="true" class="icon i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M10 2Q11 11 20 12 11 13 10 22 9 13 0 12 9 11 10 2ZM19 0Q19.8 4 24 5 19.8 5.8 19 10 18.2 5.8 14 5 18.2 4 19 0Z"/></svg>2D 횡스크롤 액션</p>
+            <h2>Aiam</h2>
+            <p class="lead"><span>인간이 되고 싶은 AI 소년, 솔.</span> <span>자신만의 기억을 찾아 떠나는 여행이 시작됩니다.</span></p>
+            <a class="button" href="/works/aiam/" aria-label="Aiam 자세히 보기">게임 살펴보기<svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article><article class="slide" data-id="harago" aria-hidden="true" inert>
+        <div class="scene scene-harago" aria-hidden="true"><img class="buddy" alt="" src="/images/harago.png"></div>
+        <div class="wrap hero-inner">
+          <div class="copy">
+            <p class="genre"><svg aria-hidden="true" class="icon i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M10 2Q11 11 20 12 11 13 10 22 9 13 0 12 9 11 10 2ZM19 0Q19.8 4 24 5 19.8 5.8 19 10 18.2 5.8 14 5 18.2 4 19 0Z"/></svg>일상 · 행동 코칭</p>
+            <h2>하라고</h2>
+            <p class="lead"><span>자꾸만 미루게 되는 일, 어디서부터 시작할까요?</span> <span>하라고와 함께 딱 3분만 해보세요.</span></p>
+            <a class="button" href="/works/harago/" aria-label="하라고 자세히 보기">앱 살펴보기<svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <div class="wrap deck">
+        <div class="controls"><button type="button" class="circle" data-move="prev" aria-label="이전 작품"><svg aria-hidden="true" class="icon i-prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14.8 5-7 7 7 7"/></svg></button><button type="button" class="circle" data-move="next" aria-label="다음 작품"><svg aria-hidden="true" class="icon i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9.2 5 7 7-7 7"/></svg></button>
+          <div class="counter" aria-hidden="true"><b>01</b><span class="track"></span>06</div>
+        </div>
+        <div class="previews" role="group" aria-label="작품 선택">
+          <button class="preview" data-index="0" aria-label="삼국맞고 · 천하통일" aria-pressed="true"><div class="scene scene-samguk" aria-hidden="true"><img class="cover" alt="" src="/images/samguk/icon.webp"></div></button><button class="preview" data-index="1" aria-label="내일은 펀치왕" aria-pressed="false"><div class="scene scene-punch" aria-hidden="true"><img class="cover" alt="" src="/games/punch-king/assets/kai.webp"></div></button><button class="preview" data-index="2" aria-label="무드팝" aria-pressed="false"><div class="scene scene-jelly" aria-hidden="true"><img class="cover" alt="" src="/moodpop/art/sprout.png"></div></button><button class="preview" data-index="3" aria-label="스토리메이트" aria-pressed="false"><div class="scene scene-storymate" aria-hidden="true"><img class="cover" alt="" src="/images/fox.webp"></div></button><button class="preview" data-index="4" aria-label="Aiam" aria-pressed="false"><div class="scene scene-aiam" aria-hidden="true"><img class="cover" alt="" src="/images/aiam-sunset.webp"></div></button><button class="preview" data-index="5" aria-label="하라고" aria-pressed="false"><div class="scene scene-harago" aria-hidden="true"><img class="cover" alt="" src="/images/harago.png"></div></button>
         </div>
       </div>
-    </main>
-    <footer class="wrap">
-      <div class="notice">
-        <span class="soon" lang="en">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4Q10 12 18 13 10 14 9 22 8 14 0 13 8 12 9 4ZM18 0Q19 5 24 6 19 7 18 12 17 7 12 6 17 5 18 0Z"/></svg>
-          Coming soon
-        </span>
-        <p data-en="We’re building a new home for CrevaLab’s games and companion apps.">크레바랩의 게임과 컴패니언 앱을 한곳에서 만날 수 있는 새 홈페이지를 준비하고 있어요.</p>
+      <div role="status" class="sr" id="announce"></div>
+    </section><section class="wrap catalog" id="works">
+      <div class="section-head">
+        <h2>게임과 앱</h2>
+        <div role="group" class="tabs" aria-label="작품 분류">
+          <button type="button" data-filter="all" aria-pressed="true">전체</button><button type="button" data-filter="game" aria-pressed="false"><svg aria-hidden="true" class="icon i-game" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.7 6H6.9C4.7 6 3.7 7.8 3 10l-1.3 5.6c-.7 3.3 1.8 5 4.1 2.8L8.4 16h7.2l2.6 2.4c2.3 2.2 4.8.5 4.1-2.8L21 10c-.7-2.2-1.7-4-3.9-4h-2.3L12 7zM6 11.3h4M8 9.3v4"/><path stroke-width="2.6" d="M15.2 12h.01m2.6-2.3h.01"/></svg>게임</button><button type="button" data-filter="app" aria-pressed="false"><svg aria-hidden="true" class="icon i-app" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>컴패니언 앱</button>
+        </div>
       </div>
+      <div class="grid"><a class="tile" data-type="game" href="/works/samguk/">
+      <div class="art"><div class="scene scene-samguk" aria-hidden="true"><img class="cover" alt="" src="/images/samguk/hero-liubei-desktop.webp" loading="lazy"></div></div>
+      <div class="tile-label"><div><h3>삼국맞고 · 천하통일</h3><p>전략 · 카드</p></div><svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
+    </a><a class="tile" data-type="game" href="/works/punch/">
+      <div class="art"><div class="scene scene-punch" aria-hidden="true"><img class="cover" alt="" src="/images/punch.webp" loading="lazy"></div></div>
+      <div class="tile-label"><div><h3>내일은 펀치왕</h3><p>스포츠 · 액션</p></div><svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
+    </a><a class="tile" data-type="game" href="/works/jelly/">
+      <div class="art"><div class="scene scene-jelly" aria-hidden="true"><span class="meadow"></span><span class="cats"><i></i><i></i><i></i></span></div></div>
+      <div class="tile-label"><div><h3>무드팝</h3><p>캐주얼 · 퍼즐</p></div><svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
+    </a><a class="tile" data-type="app" href="/works/storymate/">
+      <div class="art"><div class="scene scene-storymate" aria-hidden="true"><img class="cover" alt="" src="/images/storymate.webp" loading="lazy"></div></div>
+      <div class="tile-label"><div><h3>스토리메이트</h3><p>AI 인터랙티브 스토리</p></div><svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
+    </a><a class="tile" data-type="game" href="/works/aiam/">
+      <div class="art"><div class="scene scene-aiam" aria-hidden="true"><img class="cover" alt="" src="/images/aiam-sunset.webp" loading="lazy"></div></div>
+      <div class="tile-label"><div><h3>Aiam</h3><p>2D 횡스크롤 액션</p></div><svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
+    </a><a class="tile" data-type="app" href="/works/harago/">
+      <div class="art"><div class="scene scene-harago" aria-hidden="true"><img class="buddy" alt="" src="/images/harago.png"></div></div>
+      <div class="tile-label"><div><h3>하라고</h3><p>일상 · 행동 코칭</p></div><svg aria-hidden="true" class="icon i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div>
+    </a></div>
+      <p id="results" role="status" class="sr"></p>
+    </section><section class="studio" id="studio" aria-labelledby="about">
+      <div class="wrap">
+        <div class="ident">
+          <video muted playsinline preload="none" poster="/images/first-drop.webp" width="1920" height="1080" aria-label="물방울에서 별과 게임패드가 피어나는 크레바랩 로고">
+            <source src="/media/first-drop.mp4" type="video/mp4">
+          </video>
+          <div class="film-controls" hidden>
+            <button type="button" class="replay"><svg aria-hidden="true" class="icon i-replay" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11a9 9 0 1 1 2.2 7M3 4v7h7"/></svg>인트로 다시 보기</button>
+            <button type="button" class="audio" aria-pressed="false" aria-label="효과음과 함께 재생"><svg aria-hidden="true" class="icon i-mute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3Zm13 1 5 5m0-5-5 5"/></svg><svg aria-hidden="true" class="icon i-sound" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3ZM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg></button>
+          </div>
+        </div>
+        <div class="manifesto">
+          <p class="genre"><svg aria-hidden="true" class="icon i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M10 2Q11 11 20 12 11 13 10 22 9 13 0 12 9 11 10 2ZM19 0Q19.8 4 24 5 19.8 5.8 19 10 18.2 5.8 14 5 18.2 4 19 0Z"/></svg>스튜디오 이야기</p>
+          <h2 id="about">작은 아이디어 한 방울이<br>실험실에 떨어집니다.</h2>
+          <p>수많은 상상과 실험을 거쳐 새로운 별이 탄생하고,<br>그 별은 누군가의 일상에 즐거움과 가치를 더합니다.</p>
+          <strong>우리는 크레바랩입니다.</strong>
+
+        </div>
+      </div>
+    </section></main>
+  <footer>
+    <div class="wrap">
+      <a class="brand-link" href="/"><span class="brand-frame"><img class="brand" src="/images/crevalab.png" alt="Creva Lab" width="1200" height="300"></span></a>
       <small>© 2026 CrevaLab</small>
-    </footer>
-  </div>
-  <dialog aria-labelledby="scene-title">
-    <div class="reader">
-      <button class="close" type="button" aria-label="닫기">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
-      </button>
-      <img class="portrait" src="assets/fox.webp" width="400" height="600" alt="" loading="lazy">
-      <div class="story">
-        <p class="eyebrow" data-en="Storymate · Sample conversation">스토리메이트 · 대화 체험</p>
-        <h2 id="scene-title" data-en="Yeoubi’s Teahouse">여우비의 찻집</h2>
-        <p class="opening" data-en="Rain taps on the glass door. An old train ticket glows beside a steaming cup of tea.">빗방울이 유리문을 두드린다. 김 오른 찻잔 옆에서 낡은 차표가 금빛으로 빛난다.</p>
-        <blockquote data-en="“If you’re staying, you need to hear the rules first.”">“남겠다면 먼저 규칙부터 들어.”</blockquote>
-        <div class="choices">
-          <button type="button" data-en="Then tell me the first rule.">그럼 첫 번째 규칙부터 알려줘.</button>
-          <button type="button" data-en="Why did the ticket react to me?">차표는 왜 나한테 반응한 거야?</button>
-        </div>
-        <div class="ending" hidden>
-          <p class="answer" tabindex="-1"></p>
-          <button type="button" class="again" data-en="Try the other reply">다른 답장 고르기</button>
-        </div>
-      </div>
+      <a class="circle" href="#top" aria-label="맨 위로"><svg aria-hidden="true" class="icon i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 15 7-7 7 7"/></svg></a>
     </div>
-  </dialog>
+  </footer>
 </body>
 </html>
