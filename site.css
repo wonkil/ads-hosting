@@ -78,7 +78,7 @@ summary::-webkit-details-marker{display:none}
 .counter{gap:15px;margin-left:13px;color:#b1aebd;letter-spacing:.05em;font-size:.9rem;font-weight:510;font-variant-numeric:tabular-nums}
 .counter b{color:#fff;font-weight:710}
 .track{width:clamp(80px,8vw,155px);height:2px;background:#ffffff42;position:relative}
-.track::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--progress,calc(100% / 7));background:var(--tint,#fff);transition:width .45s}
+.track::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--progress,calc(100% / 6));background:var(--tint,#fff);transition:width .45s}
 .previews{gap:13px}
 .preview{position:relative;width:clamp(52px,4.28vw,76px);aspect-ratio:1;transition:transform .22s;isolation:isolate;border-radius:13px}
 .preview .scene{border-radius:inherit;box-shadow:0 4px 14px #0003}
@@ -115,11 +115,7 @@ summary::-webkit-details-marker{display:none}
 .preview .cats{width:100%;right:0}
 .preview .cats i{flex-basis:92%;transform:none}
 .preview .cats i:not(:nth-child(2)){display:none}
-.scene-harago{background:#ffe1b2}
-.scene-harago .buddy{width:52%;margin-left:auto;margin-right:4%;object-fit:contain}
-:is(.preview,.art) .scene-harago .buddy{margin:auto;width:100%}
-.scene-harago:has(.buddy)::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 72%,#fd9b56 0 1.5%,transparent 1.7%),radial-gradient(circle at 84% 19%,#ff9847 0 2%,transparent 2.2%),radial-gradient(circle at 75% 80%,#fff9 0 1.5%,transparent 1.7%)}
-[data-id="harago"]::before,[data-id="harago"]::after,[data-id="jelly"]::before,[data-id="jelly"]::after{background:linear-gradient(90deg,#0f0f18f7 0%,#100e1ecc 28%,#100e1e11 70%)}
+[data-id="jelly"]::before,[data-id="jelly"]::after{background:linear-gradient(90deg,#0f0f18f7 0%,#100e1ecc 28%,#100e1e11 70%)}
 .detail-top[data-id]::after{background:linear-gradient(180deg,#0a0911df,transparent 35%,transparent 65%,var(--base))}
 /* Portfolio */
 .catalog{padding-block:clamp(34px,3vw,64px) clamp(72px,8vw,138px)}
@@ -176,7 +172,6 @@ footer .circle{margin-left:auto}
 .gallery>div{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
 .enlarge{display:block;cursor:zoom-in}
 .gallery img{border-radius:18px;width:100%;object-fit:cover;aspect-ratio:2/3}
-.detail-top[data-id="harago"]~.gallery img{aspect-ratio:9/16}
 figcaption{margin-top:13px;color:#dad7e4;font-size:1rem;font-weight:580}
 .support{padding:26px 0;color:#c6c4d1}
 .support a{margin-left:15px}
@@ -245,7 +240,7 @@ body:has(dialog[open]){overflow:hidden}
   .button{margin-top:22px;padding:0 22px 0 24px;font-size:1rem;min-height:48px;gap:10px}
   .deck{bottom:32px}
   .previews{gap:8px}
-  .preview{width:min(48px,(88vw - 202px) / 7)}
+  .preview{width:min(48px,(88vw - 194px) / 6)}
   .preview::after{inset:-3px;border-radius:13px}
   .counter{display:none}
   .circle{width:40px;height:40px}
@@ -253,8 +248,6 @@ body:has(dialog[open]){overflow:hidden}
   .scene-samguk img{object-position:50% 16%}
   .scene-punch .boxer{object-position:80% 41%}
   .cats{width:90%;right:5%;bottom:11%}
-  .scene-harago .buddy{width:83%;margin:0 auto;height:81%}
-  :is(.preview,.art) .scene-harago .buddy{height:100%}
   .section-head{flex-direction:column;align-items:start;gap:17px}
   h2,.related h2,.gallery h2{font-size:1.76rem}
   .catalog{padding-top:30px}
@@ -292,7 +285,7 @@ body:has(dialog[open]){overflow:hidden}
   .tile p{font-size:1rem}
   .controls{position:absolute;right:0;bottom:calc(40px + min(11.75vw,55px))}
   .controls [data-move]{display:none}
-  .preview{width:min(10.55vw,51px)}
+  .preview{width:min(11.75vw,55px)}
   .previews{width:100%;justify-content:space-between;gap:0}
   .hero-inner{padding-bottom:calc(68px + min(11.75vw,55px))}
   .gallery figcaption{font-size:.91rem}
@@ -318,7 +311,6 @@ body:has(dialog[open]){overflow:hidden}
 [data-id="punch"],[data-active="punch"]{--tint:#ffd45e}
 [data-id="jelly"],[data-active="jelly"]{--tint:#b9f9d7}
 [data-id="aiam"],[data-active="aiam"]{--tint:#ffd3a3}
-[data-id="harago"],[data-active="harago"]{--tint:#ffcf94}
 .genre span{display:inline-flex;align-items:center;gap:17px;font-size:.9em;font-weight:520;color:#fff9}
 .genre span::before{content:"";height:.86em;margin-left:7px;width:1px;background:#fff5}
 [data-id] .genre{color:var(--tint,#cdb8ff);text-shadow:0 1px 9px #0005}
