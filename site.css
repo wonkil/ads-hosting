@@ -92,7 +92,8 @@ summary::-webkit-details-marker{display:none}
 .scene-storymate :is(img,video){object-position:68% 29%}
 .scene-storymate video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s}
 .scene-storymate video.playing{opacity:1}
-.story-mark{width:clamp(330px,32vw,576px);margin-left:-1%;filter:drop-shadow(0 3px 12px #120e2280)}
+.story-mark{display:grid;grid-template-columns:23% 77%;align-items:center;width:clamp(330px,32vw,576px);margin-left:-2.5%;filter:drop-shadow(0 3px 12px #120e2280)}
+.story-mark img{width:100%}
 [data-id="storymate"] .lead span{display:block;text-wrap:balance}
 .art .scene-storymate img{object-position:90% 41%;transform:scale(1.32);transform-origin:98% 22%}
 .scene-samguk{background:#341713}
