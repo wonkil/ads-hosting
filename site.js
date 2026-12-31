@@ -33,12 +33,26 @@ for (const link of many('.languages a')) {
   });
 }
 
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+const teahouse = one('.scene-storymate video');
+// Leave the illustration in place until the browser can actually play the scene.
+function showTeahouse(visible) {
+  if (!teahouse) return;
+  if (!visible || motion.matches || navigator.connection?.saveData) {
+    teahouse.pause();
+    return;
+  }
+  if (!teahouse.src) teahouse.src = teahouse.dataset.src;
+  if (teahouse.paused && !teahouse.ended) teahouse.play().catch(() => {});
+}
+teahouse?.addEventListener('playing', () => teahouse.classList.add('playing'));
+teahouse?.addEventListener('error', () => teahouse.classList.remove('playing'));
+
 const showcase = one('.showcase');
 if (showcase) {
   const slides = many('.slide');
   const previews = many('.preview');
   const rotation = one('.rotation');
-  const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const canRotate = slides.length > 1 && !!rotation?.animate;
   const duration = 7000;
   let active = -1;
@@ -59,6 +73,7 @@ if (showcase) {
       ? (english ? 'Play slideshow' : '자동 전환 재생')
       : (english ? 'Pause slideshow' : '자동 전환 일시정지'));
     const hold = held();
+    showTeahouse(showcase.dataset.active === 'storymate' && inView && !paused && !document.hidden);
     for (const anim of [clock, zoom]) {
       if (!anim) continue;
       if (hold) anim.pause();
@@ -82,8 +97,12 @@ if (showcase) {
   }
   function selectSlide(index, manual = true) {
     const n = (index + slides.length) % slides.length;
+    if (slides[n].dataset.id === 'storymate' && teahouse?.readyState) {
+      teahouse.currentTime = 0;
+    }
     if (n === active) {
       if (clock) clock.currentTime = 0;
+      syncPlayback();
       return;
     }
     slides.forEach((slide, i) => {
@@ -175,6 +194,59 @@ if (showcase) {
     });
   }
 }
+
+if (teahouse && !showcase && 'IntersectionObserver' in window) {
+  let visible = false;
+  const sync = () => showTeahouse(visible && !document.hidden && !one('dialog[open]'));
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    sync();
+  }).observe(teahouse);
+  const dialogs = new MutationObserver(sync);
+  for (const dialog of many('dialog')) dialogs.observe(dialog, { attributes:true, attributeFilter:['open'] });
+  motion.addEventListener('change', sync);
+  document.addEventListener('visibilitychange', sync);
+}
+
+const player = one('.story-player');
+if (player?.showModal) {
+  const posters = many('.story-preview');
+  const video = player.querySelector('video');
+  const cover = player.querySelector('.enlarge');
+  let current;
+  function playStory(index) {
+    current = (index + posters.length) % posters.length;
+    const item = posters[current];
+    const title = item.querySelector('strong').textContent;
+    one('#clip-title').textContent = title;
+    one('#clip-question').textContent = item.dataset.question;
+    cover.href = item.querySelector('img').src;
+    cover.dataset.caption = title;
+    video.poster = cover.href;
+    video.src = item.href;
+    if (!player.open) player.showModal();
+    video.play().catch(() => {}); // Native controls remain available if playback is blocked.
+  }
+  posters.forEach((item,index) => {
+    item.setAttribute('aria-haspopup', 'dialog');
+    item.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      playStory(index);
+    });
+  });
+  cover.addEventListener('click', () => video.pause());
+  player.querySelector('.prev').onclick = () => playStory(current - 1);
+  player.querySelector('.next').onclick = () => playStory(current + 1);
+  player.querySelector('.close').onclick = () => player.close();
+  player.addEventListener('click', e => { if (e.target === player) player.close(); });
+  player.addEventListener('close', () => {
+    video.pause();
+    video.removeAttribute('src');
+    video.load();
+  });
+}
+
 const popup = one('dialog.lightbox');
 if (popup) {
   for (const link of many('.enlarge')) {
